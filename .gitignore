@@ -1,0 +1,15 @@
+# 展示仓不含源码与运行产物
+*.py
+*.php
+*.js
+*.ts
+*.json
+*.ipynb
+*.pt
+*.onnx
+*.pth
+*.exe
+*.zip
+*.log
+.DS_Store
+Thumbs.db
